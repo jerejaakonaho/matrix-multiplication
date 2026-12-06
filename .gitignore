@@ -1,0 +1,5 @@
+bench
+test
+a.out
+*.o
+build/
